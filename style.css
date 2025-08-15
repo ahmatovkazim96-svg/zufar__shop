@@ -1,0 +1,40 @@
+.carousel-item {
+    height: 300px;
+}
+
+.otasi {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: relative;
+    height: 100vh; /* Butun ekran balandligi */
+}
+
+.z {
+
+    width: 1910px;
+    height: 950px; /* Nisbati saqlanadi */
+}
+
+.div {
+    font-weight: 600;
+    font-size: 20px;
+    position: absolute; /* Rasm ustida joylashishi uchun */
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%); /* Markazda joylashtirish */
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white; /* Yozuv rangi */
+    background-color: rgba(0, 0, 0, 0.5); /* Yarim shaffof fon */
+    padding: 20px; /* Yozuv atrofida bo'sh joy */
+    border-radius: 10px; /* Yumshoq burchaklar */
+    z-index: 1; /* Yozuvni rasm ustida ko'rsatish uchun */
+}
+
+.p {
+    width: 410px;
+    text-align: center; /* Yozuvni markazda joylashtirish */
+}
